@@ -63,7 +63,9 @@ List.pop()  # This will remove and return the last element of the list
 # List.sort()  This will sort the list in ascending order not in string 
 List.reverse()  # This will reverse the order of the list
 len(List)  # This will return the number of elements in the list
-
+List.count(1)  # This will return the number of times 1 appears in the list
+List.count(12.5)  # This will return the number of times 12.5 appears in the list
+# List.clear()  # This will remove all elements from the list
 
 for i in List:
     print(i)  # This will print each element in the list
