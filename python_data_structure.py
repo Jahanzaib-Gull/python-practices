@@ -215,5 +215,13 @@ print(dictionary.keys())  # This will return a view of all the keys in the dicti
 dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
 print(dictionary)  # This will print the dictionary after the popitem operation
 
-dictionary.clear()  # This will remove all key-value pairs from the dictionary
-print(dictionary)  # This will print the dictionary after the clear operation
+# dictionary.clear()  # This will remove all key-value pairs from the dictionary
+# print(dictionary)  # This will print the dictionary after the clear operation
+
+dictionary.update({"name": "Jane", "age": 25})  # This will update the dictionary with the new key-value pairs
+print(dictionary)  # This will print the updated dictionary
+
+dictionary.copy()  # This will return a shallow copy of the dictionary
+dictionary2 = dictionary.copy()  # This will create a new dictionary that is a copy of the original dictionary
+dictionary3=dictionary.fromkeys(["name", "age", "city"], "unknown")  # This will create a new dictionary with the specified keys and a default value of "unknown"
+print(dictionary3)  # This will print the new dictionary created with fromkeys
