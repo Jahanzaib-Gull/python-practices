@@ -176,9 +176,9 @@
 
 # set2 = {11, 12, 13, 14, 15}
 # set2.add(16)  # This will add 16 to the set
-set2.remove(11)  # This will remove 11 from the set
-set2.discard(12)  # This will remove 12 from the set if it exists, otherwise do nothing
-set2.clear()  # This will remove all elements from the set
+# set2.remove(11)  # This will remove 11 from the set
+# set2.discard(12)  # This will remove 12 from the set if it exists, otherwise do nothing
+# set2.clear()  # This will remove all elements from the set
 
 
 # print(set.union(set2))  # This will return a new set that is the union of set and set2
