@@ -209,5 +209,6 @@ for key, value in dictionary.items():
 dictionary.pop("city")  # This will remove the key-value pair with the key "city"
 print(dictionary)  # This will print the dictionary after the pop operation
 
-dictionary.values()  # This will return a view of all the values in the dictionary
-dictionary.keys()  # This will return a view of all the keys in the dictionary
+print(dictionary.values())  # This will return a view of all the values in the dictionary
+print(dictionary.keys())  # This will return a view of all the keys in the dictionary
+
