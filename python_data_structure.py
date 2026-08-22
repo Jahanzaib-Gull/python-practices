@@ -123,3 +123,16 @@ def smallest(lst):
 
 print("Greatest element and its index:", greatest(a))
 print("Smallest element and its index:", smallest(a))
+
+
+# Q4: find 2nd gratest
+def second_greatest(lst):
+    first = second = lst[0]
+    for i in lst:
+        if i > first:
+            second = first
+            first = i
+        elif first > i > second:
+            second = i
+    return second   
+print("Second greatest element:", second_greatest(a))
