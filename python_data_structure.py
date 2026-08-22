@@ -101,3 +101,25 @@ def mean(lst):
     return sum_of_list(lst) / len(lst)
 
 print("Mean of the list:", mean(a))
+
+# Q3 find greatest and smallest element and print its index
+def greatest(lst):
+    max_value = lst[0]
+    max_index = 0
+    for i in range(1, len(lst)):
+        if lst[i] > max_value:
+            max_value = lst[i]
+            max_index = i
+    return max_value, max_index
+
+def smallest(lst):
+    min_value = lst[0]
+    min_index = 0
+    for i in range(1, len(lst)):
+        if lst[i] < min_value:
+            min_value = lst[i]
+            min_index = i
+    return min_value, min_index
+
+print("Greatest element and its index:", greatest(a))
+print("Smallest element and its index:", smallest(a))
