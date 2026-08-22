@@ -90,3 +90,14 @@ for i in a:
 print("Positive elements:", positive_elements)
 print("Negative elements:", negative_elements)
 
+# Q2: find mean
+def sum_of_list(lst):
+    total = 0
+    for i in lst:
+        total += i
+    return total
+
+def mean(lst):
+    return sum_of_list(lst) / len(lst)
+
+print("Mean of the list:", mean(a))
