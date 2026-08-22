@@ -35,3 +35,9 @@ print(List)
 print(tuple)
 print(set)
 print(dictionary)
+
+
+print(List[0])
+print(tuple[0])
+print(set.pop())  # Sets are unordered, so this will remove and return an arbitrary element
+print(dictionary.values())  # This will return a view of all the values in the dictionary)
