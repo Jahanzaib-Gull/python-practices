@@ -20,5 +20,7 @@ multiply(2,3,4,5)
 def adition(a,b,c=0,d=12):
     return a+b+c+d
 
-adition(2,3)
+adition(2,3,5,5)
+
+
 
