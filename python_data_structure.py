@@ -158,3 +158,9 @@
 
 # print(tuple.__add__((11, 12)))  # This will return a new tuple that is the concatenation of the original tuple and (11, 12)
 # print(tuple[-1])  # This will print the last element of the tuple
+
+
+
+set = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
+
+# print(set[1])  # This will raise an error because sets are unordered and do not support indexing
