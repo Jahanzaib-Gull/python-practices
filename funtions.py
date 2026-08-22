@@ -17,10 +17,15 @@ multiply(2,3,4,5)
 
 
 # default arguments
-def adition(a,b,c=0,d=12):
+def adition(a,b,d=12,c):
     return a+b+c+d
 
 adition(2,3,5,5)
 
 
+# PS E:\Python\python-practices> python -u "e:\Python\python-practices\funtions.py"
+#   File "e:\Python\python-practices\funtions.py", line 20
+#     def adition(a,b,d=12,c):
+#                          ^
+# SyntaxError: parameter without a default follows parameter witha default
 
