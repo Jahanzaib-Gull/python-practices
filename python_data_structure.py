@@ -48,3 +48,5 @@ a = "hellQ"
 
 
 List[0] = 2  # This will work because lists are mutable in Python
+
+tuple[0] = 2  # This will raise an error because tuples are immutable in Python
