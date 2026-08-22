@@ -193,44 +193,44 @@
 # s = {1,"hello",(1,2,3),12.5,True,[1,2,3]}  # This will raise an error because lists are mutable and cannot be added to a set
 
 
-dictionary = {
-    "name": "John",
-    "age": 30,
-    "city": "New York"
-}
-print(dictionary["name"])  # This will print the value associated with the key "name"
-dictionary["age"] = 31  # This will update the value associated with the key "age"
-dictionary["country"] = "USA"  # This will add a new key-value pair to the dictionary
-print(dictionary)  # This will print the updated dictionary
+# dictionary = {
+#     "name": "John",
+#     "age": 30,
+#     "city": "New York"
+# }
+# print(dictionary["name"])  # This will print the value associated with the key "name"
+# dictionary["age"] = 31  # This will update the value associated with the key "age"
+# dictionary["country"] = "USA"  # This will add a new key-value pair to the dictionary
+# print(dictionary)  # This will print the updated dictionary
 
-for key, value in dictionary.items():
-    print(f"{key}-> {value}")  # This will print each key-value pair in the dictionary
+# for key, value in dictionary.items():
+#     print(f"{key}-> {value}")  # This will print each key-value pair in the dictionary
 
-dictionary.pop("city")  # This will remove the key-value pair with the key "city"
-print(dictionary)  # This will print the dictionary after the pop operation
+# dictionary.pop("city")  # This will remove the key-value pair with the key "city"
+# print(dictionary)  # This will print the dictionary after the pop operation
 
-print(dictionary.values())  # This will return a view of all the values in the dictionary
-print(dictionary.keys())  # This will return a view of all the keys in the dictionary
+# print(dictionary.values())  # This will return a view of all the values in the dictionary
+# print(dictionary.keys())  # This will return a view of all the keys in the dictionary
 
-dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
-print(dictionary)  # This will print the dictionary after the popitem operation
+# dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
+# print(dictionary)  # This will print the dictionary after the popitem operation
 
-# dictionary.clear()  # This will remove all key-value pairs from the dictionary
-# print(dictionary)  # This will print the dictionary after the clear operation
+# # dictionary.clear()  # This will remove all key-value pairs from the dictionary
+# # print(dictionary)  # This will print the dictionary after the clear operation
 
-dictionary.update({"name": "Jane", "age": 25})  # This will update the dictionary with the new key-value pairs
-print(dictionary)  # This will print the updated dictionary
+# dictionary.update({"name": "Jane", "age": 25})  # This will update the dictionary with the new key-value pairs
+# print(dictionary)  # This will print the updated dictionary
 
-dictionary.copy()  # This will return a shallow copy of the dictionary
-dictionary2 = dictionary.copy()  # This will create a new dictionary that is a copy of the original dictionary
-dictionary3=dictionary.fromkeys(["name", "age", "city"], "unknown")  # This will create a new dictionary with the specified keys and a default value of "unknown"
-print(dictionary3)  # This will print the new dictionary created with fromkeys
+# dictionary.copy()  # This will return a shallow copy of the dictionary
+# dictionary2 = dictionary.copy()  # This will create a new dictionary that is a copy of the original dictionary
+# dictionary3=dictionary.fromkeys(["name", "age", "city"], "unknown")  # This will create a new dictionary with the specified keys and a default value of "unknown"
+# print(dictionary3)  # This will print the new dictionary created with fromkeys
 
-print(dictionary.get("name"))  # This will return the value associated with the key "name"
-print(dictionary.get("height", 0))  # This will return the value associated with the key "height", or 0 if the key is not found
-dictionary.setdefault("height", 180)  # This will return the value associated with the key "height", or set it to 180 if the key is not found
-print(dictionary)  # This will print the dictionary after setting the default value for "height"
-print(dictionary.items())  # This will return a view of all the key-value pairs in the dictionary
+# print(dictionary.get("name"))  # This will return the value associated with the key "name"
+# print(dictionary.get("height", 0))  # This will return the value associated with the key "height", or 0 if the key is not found
+# dictionary.setdefault("height", 180)  # This will return the value associated with the key "height", or set it to 180 if the key is not found
+# print(dictionary)  # This will print the dictionary after setting the default value for "height"
+# print(dictionary.items())  # This will return a view of all the key-value pairs in the dictionary
 
-dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
-print(dictionary)  # This will print the dictionary after the popitem operation
+# dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
+# print(dictionary)  # This will print the dictionary after the popitem operation
