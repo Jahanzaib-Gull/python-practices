@@ -168,15 +168,18 @@
 
 
 
-# set = {1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 10}
+set = {1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 10}
 
-# # print(set[1])  # This will raise an error because sets are unordered and do not support indexing
-# print(set.pop())  # This will remove and return an arbitrary element from the set
-# print(set)  # This will print the set after the pop operations
+# print(set[1])  # This will raise an error because sets are unordered and do not support indexing
+print(set.pop())  # This will remove and return an arbitrary element from the set
+print(set)  # This will print the set after the pop operations
 
-# set2 = {11, 12, 13, 14, 15}
+set2 = {11, 12, 13, 14, 15}
 
-# print(set.union(set2))  # This will return a new set that is the union of set and set2
-# print(set.intersection(set2))  # This will return a new set that is the intersection
-# print(set.difference(set2))  # This will return a new set that is the difference of set and set2
-# print(set.symmetric_difference(set2))  # This will return a new set that is the symmetric difference of set and set2
+print(set.union(set2))  # This will return a new set that is the union of set and set2
+print(set.intersection(set2))  # This will return a new set that is the intersection
+print(set.difference(set2))  # This will return a new set that is the difference of set and set2
+print(set.symmetric_difference(set2))  # This will return a new set that is the symmetric difference of set and set2
+
+print(set.issubset(set2))  # This will return True if set is a subset of set2, otherwise False
+print(set.issuperset(set2))  # This will return True if set is a
