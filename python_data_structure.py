@@ -225,3 +225,5 @@ dictionary.copy()  # This will return a shallow copy of the dictionary
 dictionary2 = dictionary.copy()  # This will create a new dictionary that is a copy of the original dictionary
 dictionary3=dictionary.fromkeys(["name", "age", "city"], "unknown")  # This will create a new dictionary with the specified keys and a default value of "unknown"
 print(dictionary3)  # This will print the new dictionary created with fromkeys
+
+print(dictionary.get("name"))  # This will return the value associated with the key "name"
