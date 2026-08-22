@@ -16,3 +16,12 @@ dictionary = {
 
 
 # other data structures linked list, stack, queue, tree, graph, hash table, heap, trie, etc.
+
+print(type(a))
+print(type(b))
+print(type(c))
+print(type(d))
+print(type(List))
+print(type(tuple))
+print(type(set))
+print(type(dictionary))
