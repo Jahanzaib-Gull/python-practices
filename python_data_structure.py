@@ -54,3 +54,12 @@ tuple[0] = 2  # This will raise an error because tuples are immutable in Python
 set.add(2)  # This will work because sets are mutable in Python
 
 dictionary["name"] = "Jane"  # This will work because dictionaries are mutable in Python
+
+
+List.append(3)  # This will add 3 to the end of the list
+List.remove(1)  # This will remove 1 from the list
+List.insert(1, 4)  # This will insert 4 at index 1 in the list
+List.pop()  # This will remove and return the last element of the list
+List.sort()  # This will sort the list in ascending order
+List.reverse()  # This will reverse the order of the list
+len(List)  # This will return the number of elements in the list
