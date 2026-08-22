@@ -175,6 +175,8 @@
 # print(set)  # This will print the set after the pop operations
 
 # set2 = {11, 12, 13, 14, 15}
+# set2.add(16)  # This will add 16 to the set
+
 
 # print(set.union(set2))  # This will return a new set that is the union of set and set2
 # print(set.intersection(set2))  # This will return a new set that is the intersection
@@ -187,3 +189,9 @@
 
 # s = {1,"hello",(1,2,3),12.5,True,[1,2,3]}  # This will raise an error because lists are mutable and cannot be added to a set
 
+
+dictionary = {
+    "name": "John",
+    "age": 30,
+    "city": "New York"
+}
