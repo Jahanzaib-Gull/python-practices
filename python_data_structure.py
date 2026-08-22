@@ -159,21 +159,24 @@
 # print(tuple.__add__((11, 12)))  # This will return a new tuple that is the concatenation of the original tuple and (11, 12)
 # print(tuple[-1])  # This will print the last element of the tuple
 
-def students():
-    return("zaib",24,"male")
-info = students()
+# def students():
+#     return("zaib",24,"male")
+# info = students()
 
-name,age,gender = info
+# name,age,gender = info
 
-set = {1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 10}
 
-# print(set[1])  # This will raise an error because sets are unordered and do not support indexing
-print(set.pop())  # This will remove and return an arbitrary element from the set
-print(set)  # This will print the set after the pop operations
 
-set2 = {11, 12, 13, 14, 15}
 
-print(set.union(set2))  # This will return a new set that is the union of set and set2
-print(set.intersection(set2))  # This will return a new set that is the intersection
-print(set.difference(set2))  # This will return a new set that is the difference of set and set2
-print(set.symmetric_difference(set2))  # This will return a new set that is the symmetric difference of set and set2
+# set = {1, 2, 3, 4, 5, 6, 7, 8, 9, 9, 10}
+
+# # print(set[1])  # This will raise an error because sets are unordered and do not support indexing
+# print(set.pop())  # This will remove and return an arbitrary element from the set
+# print(set)  # This will print the set after the pop operations
+
+# set2 = {11, 12, 13, 14, 15}
+
+# print(set.union(set2))  # This will return a new set that is the union of set and set2
+# print(set.intersection(set2))  # This will return a new set that is the intersection
+# print(set.difference(set2))  # This will return a new set that is the difference of set and set2
+# print(set.symmetric_difference(set2))  # This will return a new set that is the symmetric difference of set and set2
