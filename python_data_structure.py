@@ -198,3 +198,7 @@ dictionary = {
     "age": 30,
     "city": "New York"
 }
+print(dictionary["name"])  # This will print the value associated with the key "name"
+dictionary["age"] = 31  # This will update the value associated with the key "age"
+dictionary["country"] = "USA"  # This will add a new key-value pair to the dictionary
+print(dictionary)  # This will print the updated dictionary
