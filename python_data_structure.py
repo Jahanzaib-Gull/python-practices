@@ -157,3 +157,4 @@ print(tuple.index(3))  # This will return the index of the first occurrence of 3
 print(tuple.count(2))  # This will return the number of times 2 appears in the tuple
 
 print(tuple.__add__((11, 12)))  # This will return a new tuple that is the concatenation of the original tuple and (11, 12)
+print(tuple[-1])  # This will print the last element of the tuple
