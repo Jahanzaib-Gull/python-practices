@@ -74,3 +74,19 @@
 #     print(List[i])  # This will print the first three elements in the list  
 
 # print(dir(list))
+
+
+# Q1: print all positive and negative elements seprately from the list
+
+a = [1, -2, 3, -4, 5, -6, 7, -8, 9, -10]
+positive_elements = []
+negative_elements = []
+for i in a:
+    if i > 0:
+        positive_elements.append(i)
+    else:
+        negative_elements.append(i)
+
+print("Positive elements:", positive_elements)
+print("Negative elements:", negative_elements)
+
