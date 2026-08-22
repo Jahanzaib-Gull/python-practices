@@ -25,3 +25,13 @@ print(type(List))
 print(type(tuple))
 print(type(set))
 print(type(dictionary))
+
+
+print(a)
+print(b)
+print(c)
+print(d)
+print(List)
+print(tuple)
+print(set)
+print(dictionary)
