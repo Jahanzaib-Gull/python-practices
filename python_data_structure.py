@@ -4,7 +4,7 @@ c = 12.5
 d = True
 
 # inbuilt data structures
-List = [1,"hello",12.5,True]
+List = [1,"hello",12.5,True,1,1,1,1]
 tuple = (1,"hello",12.5,True)
 set = {1,"hello",12.5,True}
 dictionary = {
@@ -70,3 +70,4 @@ for i in List:
 
 for i in range(0,len(List)):
     print(List[i])  # This will print the first three elements in the list  
+
