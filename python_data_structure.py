@@ -4,10 +4,14 @@ c = 12.5
 d = True
 
 # inbuilt data structures
-List = [1,2,3,4,5]
-tuple = (1,2,3,4,5)
-set = {1,2,3,4,5}
-dictionary = {"name":"John", "age":30, "city":"New York"}
+List = [1,"hello",12.5,True]
+tuple = (1,"hello",12.5,True)
+set = {1,"hello",12.5,True}
+dictionary = {
+    "name": "John",
+    "age": 30,
+    "city": "New York"
+}
 
 
 
