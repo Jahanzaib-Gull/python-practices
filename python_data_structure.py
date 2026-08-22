@@ -271,3 +271,12 @@
 
 
 # Q4  Combine two dicts, adding values for common keys.
+d1 = {'a': 100, 'b': 200, 'c':300}
+d2 = {'a': 300, 'b': 200, 'd':400}
+for key in d2:
+    if key in d1:
+        d1[key] += d2[key]  # This will add the value from d2 to the existing value in d1 for common keys
+    else:
+        d1[key] = d2[key]  # This will add the key-value pair from d2 to d1 if the key does not exist in d1
+
+print("Combined dictionary with added values for common keys:", d1)  # This will print the combined dictionary
