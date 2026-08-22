@@ -52,3 +52,5 @@ List[0] = 2  # This will work because lists are mutable in Python
 tuple[0] = 2  # This will raise an error because tuples are immutable in Python
 
 set.add(2)  # This will work because sets are mutable in Python
+
+dictionary["name"] = "Jane"  # This will work because dictionaries are mutable in Python
