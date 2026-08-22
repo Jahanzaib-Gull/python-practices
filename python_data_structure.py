@@ -152,3 +152,4 @@
 tuple = (1, 2, 3, 4, 5)
 
 print(tuple[0])  # This will print the first element of the tuple
+# tuple[0] = 10   This will raise an error because tuples are immutable in Python
