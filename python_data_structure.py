@@ -249,3 +249,8 @@
 
 
 # Q2 sum of all values in dictionary
+d = {"a": 1, "b": 2, "c": 3}
+# sum = 0
+# for value in d.values():
+#     sum += value  # This will add each value in the dictionary to the sum
+# print("Sum of all values in the dictionary:", sum)  # This will print the sum
