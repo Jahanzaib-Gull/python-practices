@@ -249,11 +249,22 @@
 
 
 # Q2 sum of all values in dictionary
-d = {"a": 1, "b": 2, "c": 3}
-# sum = 0
-# for value in d.values():
-#     sum += value  # This will add each value in the dictionary to the sum
-# print("Sum of all values in the dictionary:", sum)  # This will print the sum
+# d = {"a": 1, "b": 2, "c": 3}
+# # sum = 0
+# # for value in d.values():
+# #     sum += value  # This will add each value in the dictionary to the sum
+# # print("Sum of all values in the dictionary:", sum)  # This will print the sum
 
-total_sum = sum(d.values())  # This will calculate the sum of all values in the dictionary using the built-in sum function
-print("Sum of all values in the dictionary:", total_sum)  # This will print the
+# total_sum = sum(d.values())  # This will calculate the sum of all values in the dictionary using the built-in sum function
+# print("Sum of all values in the dictionary:", total_sum)  # This will print the
+
+
+# Q3 Count the frequency of each element in a list using a dictionary
+l = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+frequency = {}
+for element in l:
+    if element in frequency:
+        frequency[element] += 1  # This will increment the count for the element if it already exists in the dictionary
+    else:
+        frequency[element] = 1  # This will initialize the count for the element to 1 if it does not exist in the dictionary
+print("Frequency of each element in the list:", frequency)  # This will print the frequency dictionary
