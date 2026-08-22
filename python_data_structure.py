@@ -212,3 +212,8 @@ print(dictionary)  # This will print the dictionary after the pop operation
 print(dictionary.values())  # This will return a view of all the values in the dictionary
 print(dictionary.keys())  # This will return a view of all the keys in the dictionary
 
+dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
+print(dictionary)  # This will print the dictionary after the popitem operation
+
+dictionary.clear()  # This will remove all key-value pairs from the dictionary
+print(dictionary)  # This will print the dictionary after the clear operation
