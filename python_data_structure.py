@@ -164,3 +164,5 @@
 set = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10}
 
 # print(set[1])  # This will raise an error because sets are unordered and do not support indexing
+print(set.pop())  # This will remove and return an arbitrary element from the set
+print(set)  # This will print the set after the pop operations
