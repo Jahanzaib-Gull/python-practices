@@ -1,76 +1,76 @@
-a = "hello"
-b = 12
-c = 12.5
-d = True
+# a = "hello"
+# b = 12
+# c = 12.5
+# d = True
 
-# inbuilt data structures
-List = [1,"hello",12.5,True,1,1,1,1]
-tuple = (1,"hello",12.5,True)
-set = {1,"hello",12.5,True}
-dictionary = {
-    "name": "John",
-    "age": 30,
-    "city": "New York"
-}
-
-
-
-# other data structures linked list, stack, queue, tree, graph, hash table, heap, trie, etc.
-
-print(type(a))
-print(type(b))
-print(type(c))
-print(type(d))
-print(type(List))
-print(type(tuple))
-print(type(set))
-print(type(dictionary))
+# # inbuilt data structures
+# List = [1,"hello",12.5,True,1,1,1,1]
+# tuple = (1,"hello",12.5,True)
+# set = {1,"hello",12.5,True}
+# dictionary = {
+#     "name": "John",
+#     "age": 30,
+#     "city": "New York"
+# }
 
 
-print(a)
-print(b)
-print(c)
-print(d)
-print(List)
-print(tuple)
-print(set)
-print(dictionary)
+
+# # other data structures linked list, stack, queue, tree, graph, hash table, heap, trie, etc.
+
+# print(type(a))
+# print(type(b))
+# print(type(c))
+# print(type(d))
+# print(type(List))
+# print(type(tuple))
+# print(type(set))
+# print(type(dictionary))
 
 
-print(List[0])
-print(tuple[0])
-print(set.pop())  # Sets are unordered, so this will remove and return an arbitrary element
-print(dictionary.values())  # This will return a view of all the values in the dictionary)
+# print(a)
+# print(b)
+# print(c)
+# print(d)
+# print(List)
+# print(tuple)
+# print(set)
+# print(dictionary)
 
 
-a = "hellQ"
-# a[-1]= "o"  This will raise an error because strings are immutable in Python
+# print(List[0])
+# print(tuple[0])
+# print(set.pop())  # Sets are unordered, so this will remove and return an arbitrary element
+# print(dictionary.values())  # This will return a view of all the values in the dictionary)
 
 
-List[0] = 2  # This will work because lists are mutable in Python
-
-# tuple[0] = 2   This will raise an error because tuples are immutable in Python
-
-set.add(2)  # This will work because sets are mutable in Python
-
-dictionary["name"] = "Jane"  # This will work because dictionaries are mutable in Python
+# a = "hellQ"
+# # a[-1]= "o"  This will raise an error because strings are immutable in Python
 
 
-List.append(3)  # This will add 3 to the end of the list
-List.remove(1)  # This will remove 1 from the list
-List.insert(1, 4)  # This will insert 4 at index 1 in the list
-List.pop()  # This will remove and return the last element of the list
-# List.sort()  This will sort the list in ascending order not in string 
-List.reverse()  # This will reverse the order of the list
-len(List)  # This will return the number of elements in the list
-List.count(1)  # This will return the number of times 1 appears in the list
-List.count(12.5)  # This will return the number of times 12.5 appears in the list
-# List.clear()  # This will remove all elements from the list
+# List[0] = 2  # This will work because lists are mutable in Python
 
-for i in List:
-    print(i)  # This will print each element in the list
+# # tuple[0] = 2   This will raise an error because tuples are immutable in Python
 
-for i in range(0,len(List)):
-    print(List[i])  # This will print the first three elements in the list  
+# set.add(2)  # This will work because sets are mutable in Python
 
-print(dir(list))
+# dictionary["name"] = "Jane"  # This will work because dictionaries are mutable in Python
+
+
+# List.append(3)  # This will add 3 to the end of the list
+# List.remove(1)  # This will remove 1 from the list
+# List.insert(1, 4)  # This will insert 4 at index 1 in the list
+# List.pop()  # This will remove and return the last element of the list
+# # List.sort()  This will sort the list in ascending order not in string 
+# List.reverse()  # This will reverse the order of the list
+# len(List)  # This will return the number of elements in the list
+# List.count(1)  # This will return the number of times 1 appears in the list
+# List.count(12.5)  # This will return the number of times 12.5 appears in the list
+# # List.clear()  # This will remove all elements from the list
+
+# for i in List:
+#     print(i)  # This will print each element in the list
+
+# for i in range(0,len(List)):
+#     print(List[i])  # This will print the first three elements in the list  
+
+# print(dir(list))
