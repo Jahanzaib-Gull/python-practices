@@ -78,70 +78,70 @@
 
 # Q1: print all positive and negative elements seprately from the list
 
-a = [1, -2, 3, -4, 5, -6, 7, -8, 9, -10]
-positive_elements = []
-negative_elements = []
-for i in a:
-    if i > 0:
-        positive_elements.append(i)
-    else:
-        negative_elements.append(i)
+# a = [1, -2, 3, -4, 5, -6, 7, -8, 9, -10]
+# positive_elements = []
+# negative_elements = []
+# for i in a:
+#     if i > 0:
+#         positive_elements.append(i)
+#     else:
+#         negative_elements.append(i)
 
-print("Positive elements:", positive_elements)
-print("Negative elements:", negative_elements)
+# print("Positive elements:", positive_elements)
+# print("Negative elements:", negative_elements)
 
-# Q2: find mean
-def sum_of_list(lst):
-    total = 0
-    for i in lst:
-        total += i
-    return total
+# # Q2: find mean
+# def sum_of_list(lst):
+#     total = 0
+#     for i in lst:
+#         total += i
+#     return total
 
-def mean(lst):
-    return sum_of_list(lst) / len(lst)
+# def mean(lst):
+#     return sum_of_list(lst) / len(lst)
 
-print("Mean of the list:", mean(a))
+# print("Mean of the list:", mean(a))
 
-# Q3 find greatest and smallest element and print its index
-def greatest(lst):
-    max_value = lst[0]
-    max_index = 0
-    for i in range(1, len(lst)):
-        if lst[i] > max_value:
-            max_value = lst[i]
-            max_index = i
-    return max_value, max_index
+# # Q3 find greatest and smallest element and print its index
+# def greatest(lst):
+#     max_value = lst[0]
+#     max_index = 0
+#     for i in range(1, len(lst)):
+#         if lst[i] > max_value:
+#             max_value = lst[i]
+#             max_index = i
+#     return max_value, max_index
 
-def smallest(lst):
-    min_value = lst[0]
-    min_index = 0
-    for i in range(1, len(lst)):
-        if lst[i] < min_value:
-            min_value = lst[i]
-            min_index = i
-    return min_value, min_index
+# def smallest(lst):
+#     min_value = lst[0]
+#     min_index = 0
+#     for i in range(1, len(lst)):
+#         if lst[i] < min_value:
+#             min_value = lst[i]
+#             min_index = i
+#     return min_value, min_index
 
-print("Greatest element and its index:", greatest(a))
-print("Smallest element and its index:", smallest(a))
-
-
-# Q4: find 2nd gratest
-def second_greatest(lst):
-    first = second = lst[0]
-    for i in lst:
-        if i > first:
-            second = first
-            first = i
-        elif first > i > second:
-            second = i
-    return second   
-print("Second greatest element:", second_greatest(a))
+# print("Greatest element and its index:", greatest(a))
+# print("Smallest element and its index:", smallest(a))
 
 
-# check is it sorted or not
-def is_sorted(lst):
-    for i in range(len(lst) - 1):
-        if lst[i] > lst[i + 1]:
-            return False
-    return True
-print("Is the list sorted?:", is_sorted(a))
+# # Q4: find 2nd gratest
+# def second_greatest(lst):
+#     first = second = lst[0]
+#     for i in lst:
+#         if i > first:
+#             second = first
+#             first = i
+#         elif first > i > second:
+#             second = i
+#     return second   
+# print("Second greatest element:", second_greatest(a))
+
+
+# # check is it sorted or not
+# def is_sorted(lst):
+#     for i in range(len(lst) - 1):
+#         if lst[i] > lst[i + 1]:
+#             return False
+#     return True
+# print("Is the list sorted?:", is_sorted(a))
