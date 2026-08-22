@@ -67,3 +67,6 @@ len(List)  # This will return the number of elements in the list
 
 for i in List:
     print(i)  # This will print each element in the list
+
+for i in range(0,len(List)):
+    print(List[i])  # This will print the first three elements in the list  
