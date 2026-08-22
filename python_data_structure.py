@@ -145,3 +145,10 @@
 #             return False
 #     return True
 # print("Is the list sorted?:", is_sorted(a))
+
+
+
+
+tuple = (1, 2, 3, 4, 5)
+
+print(tuple[0])  # This will print the first element of the tuple
