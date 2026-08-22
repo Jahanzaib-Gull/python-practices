@@ -205,3 +205,6 @@ print(dictionary)  # This will print the updated dictionary
 
 for key, value in dictionary.items():
     print(f"{key}-> {value}")  # This will print each key-value pair in the dictionary
+
+dictionary.pop("city")  # This will remove the key-value pair with the key "city"
+print(dictionary)  # This will print the dictionary after the pop operation
