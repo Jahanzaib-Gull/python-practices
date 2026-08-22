@@ -153,5 +153,7 @@ tuple = (1, 2, 2, 5, 3, 4, 5, 6, 7, 8, 9, 10)
 
 print(tuple[0])  # This will print the first element of the tuple
 # tuple[0] = 10   This will raise an error because tuples are immutable in Python
-tuple.index(3)  # This will return the index of the first occurrence of 3 in the tuple
-tuple.count(2)  # This will return the number of times 2 appears in the tuple
+print(tuple.index(3))  # This will return the index of the first occurrence of 3 in the tuple
+print(tuple.count(2))  # This will return the number of times 2 appears in the tuple
+
+print(tuple.__add__((11, 12)))  # This will return a new tuple that is the concatenation of the original tuple and (11, 12)
