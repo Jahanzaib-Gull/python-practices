@@ -234,3 +234,14 @@
 
 # dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
 # print(dictionary)  # This will print the dictionary after the popitem operation
+
+
+# Q1: merge 2 dictionaries
+d1 = {"a": 1, "b": 2}
+d2 = {"d": 3, "c": 4}
+# d1.update(d2)  # This will merge d2 into d1, updating d1 with the key-value pairs from d2
+# print(d1)  # This will print the merged dictionary
+
+for key, value in d2.items():
+    d1[key] = value  # This will add each key-value pair from d2 to d1
+print(d1)  # This will print the merged dictionary
