@@ -136,3 +136,11 @@ def second_greatest(lst):
             second = i
     return second   
 print("Second greatest element:", second_greatest(a))
+
+
+# check is it sorted or not
+def is_sorted(lst):
+    for i in range(len(lst) - 1):
+        if lst[i] > lst[i + 1]:
+            return False
+    return True
