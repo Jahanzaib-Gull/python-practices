@@ -260,11 +260,14 @@
 
 
 # Q3 Count the frequency of each element in a list using a dictionary
-l = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
-frequency = {}
-for element in l:
-    if element in frequency:
-        frequency[element] += 1  # This will increment the count for the element if it already exists in the dictionary
-    else:
-        frequency[element] = 1  # This will initialize the count for the element to 1 if it does not exist in the dictionary
-print("Frequency of each element in the list:", frequency)  # This will print the frequency dictionary
+# l = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+# frequency = {}
+# for element in l:
+#     if element in frequency:
+#         frequency[element] += 1  # This will increment the count for the element if it already exists in the dictionary
+#     else:
+#         frequency[element] = 1  # This will initialize the count for the element to 1 if it does not exist in the dictionary
+# print("Frequency of each element in the list:", frequency)  # This will print the frequency dictionary
+
+
+# Q4  Combine two dicts, adding values for common keys.
