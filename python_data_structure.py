@@ -44,4 +44,4 @@ print(dictionary.values())  # This will return a view of all the values in the d
 
 
 a = "hellQ"
-a[-1]= "o"  # This will raise an error because strings are immutable in Python
+# a[-1]= "o"  This will raise an error because strings are immutable in Python
