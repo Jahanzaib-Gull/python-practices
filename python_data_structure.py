@@ -231,3 +231,6 @@ print(dictionary.get("height", 0))  # This will return the value associated with
 dictionary.setdefault("height", 180)  # This will return the value associated with the key "height", or set it to 180 if the key is not found
 print(dictionary)  # This will print the dictionary after setting the default value for "height"
 print(dictionary.items())  # This will return a view of all the key-value pairs in the dictionary
+
+dictionary.popitem()  # This will remove and return an arbitrary key-value pair from the dictionary
+print(dictionary)  # This will print the dictionary after the popitem operation
