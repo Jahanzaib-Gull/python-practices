@@ -17,7 +17,7 @@ multiply(2,3,4,5)
 
 
 # default arguments
-def adition(a,b,d=12,c):
+def adition(a,b,d=12,c=5):
     return a+b+c+d
 
 adition(2,3,5,5)
