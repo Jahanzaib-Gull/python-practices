@@ -227,3 +227,6 @@ dictionary3=dictionary.fromkeys(["name", "age", "city"], "unknown")  # This will
 print(dictionary3)  # This will print the new dictionary created with fromkeys
 
 print(dictionary.get("name"))  # This will return the value associated with the key "name"
+print(dictionary.get("height", 0))  # This will return the value associated with the key "height", or 0 if the key is not found
+dictionary.setdefault("height", 180)  # This will return the value associated with the key "height", or set it to 180 if the key is not found
+print(dictionary)  # This will print the dictionary after setting the default value for "height"
