@@ -254,3 +254,6 @@ d = {"a": 1, "b": 2, "c": 3}
 # for value in d.values():
 #     sum += value  # This will add each value in the dictionary to the sum
 # print("Sum of all values in the dictionary:", sum)  # This will print the sum
+
+total_sum = sum(d.values())  # This will calculate the sum of all values in the dictionary using the built-in sum function
+print("Sum of all values in the dictionary:", total_sum)  # This will print the
