@@ -144,3 +144,4 @@ def is_sorted(lst):
         if lst[i] > lst[i + 1]:
             return False
     return True
+print("Is the list sorted?:", is_sorted(a))
