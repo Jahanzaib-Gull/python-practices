@@ -63,3 +63,7 @@ List.pop()  # This will remove and return the last element of the list
 List.sort()  # This will sort the list in ascending order
 List.reverse()  # This will reverse the order of the list
 len(List)  # This will return the number of elements in the list
+
+
+for i in List:
+    print(i)  # This will print each element in the list
