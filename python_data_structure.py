@@ -182,4 +182,8 @@
 # print(set.symmetric_difference(set2))  # This will return a new set that is the symmetric difference of set and set2
 
 # print(set.issubset(set2))  # This will return True if set is a subset of set2, otherwise False
-# print(set.issuperset(set2))  # This will return True if set is a
+# print(set.issuperset(set2))  # This will return True if set is a superset of set2, otherwise False
+
+
+# s = {1,"hello",(1,2,3),12.5,True,[1,2,3]}  # This will raise an error because lists are mutable and cannot be added to a set
+
