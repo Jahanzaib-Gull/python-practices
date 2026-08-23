@@ -5,9 +5,10 @@
 # print("5 is greater than 3")
 
 
-
+# these are some of the common exceptions in python
 # ZeroDivisionError
 
-# a = 10
-# b = 0
-# print(a/b)
+# type error
+
+# # value error   
+# num = int("hello")
