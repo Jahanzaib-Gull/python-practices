@@ -26,6 +26,8 @@ except Exception as err:
     print(f"Error: {err}")
 else:
     print("Division successful!")
+finally:
+    print("Execution completed.") # it will always execute whether there is an exception or not
     
     
 
