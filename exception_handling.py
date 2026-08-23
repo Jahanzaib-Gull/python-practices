@@ -14,9 +14,16 @@
 # num = int("hello")
 
 
+
+
 a= int(input("Enter a number: "))
 b= int(input("Enter another number: "))
 
-print(a/b)
+# print(a/b)
+try:
+    print(a/b)
+except Exception as err:
+    print(f"Error: {err}")
+    
 
 name = input("Enter your name: ")
