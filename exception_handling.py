@@ -24,6 +24,9 @@ try:
     print(a/b)
 except Exception as err:
     print(f"Error: {err}")
+else:
+    print("Division successful!")
+    
     
 
 name = input("Enter your name: ")
