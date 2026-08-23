@@ -5,7 +5,14 @@
 # file.close()
 
 
-file = open("file.txt", "r")
+# file = open("file.txt", "r")
 
-print(file.read())
+# print(file.read())
+# file.close()
+
+
+file = open("file.txt", "a")
+
+dta = input("Enter data to append to the file: ")
+file.write(dta)
 file.close()
