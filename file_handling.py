@@ -1,6 +1,11 @@
-file = open("file.txt", "w")
+# file = open("file.txt", "w")
 
-data = input("Enter data to write to the file: ")
-file.write(data)
+# data = input("Enter data to write to the file: ")
+# file.write(data)
+# file.close()
+
+
+file = open("file.txt", "r")
+
+print(file.read())
 file.close()
-    
