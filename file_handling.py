@@ -18,6 +18,6 @@
 # file.close()
 
 
-with open("file.txt", "r") as file:
-    print(file.read())
-# by with keyword we don't need to close the file explicitly, it will automatically close the file after the block of code is executed.
+# with open("file.txt", "r") as file:
+#     print(file.read())
+# # by with keyword we don't need to close the file explicitly, it will automatically close the file after the block of code is executed.
