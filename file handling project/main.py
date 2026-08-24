@@ -68,8 +68,16 @@ def updatefile():
 
 
 def deletefile():
-    pass
-
+    try:
+        name = input("Enter the name of the file: ")
+        path = Path(name)
+        if path.exists():
+            path.unlink()
+            print("file deleted")
+        else:
+            print("no file exists")
+    except Exception as err:
+        print(f"an error occured as {err}")
 
 
 
