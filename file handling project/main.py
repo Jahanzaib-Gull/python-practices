@@ -1,5 +1,21 @@
+from pathlib import Path
+import os
+
+
+
 def createfile():
-    pass
+    try:
+        name = input("Enter the name of the file: ")
+        path = Path(name)
+        if not path.exists():
+            with open(path,"w") as f:
+                data = input("what you want to write:-")
+                f.write(data)
+            print("file created successfully")
+        else:
+            print("error file name already exists")
+    except Exception as err:
+        print(f"an error occured as {err}")
 
 def readfile():
     pass
