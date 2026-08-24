@@ -33,7 +33,30 @@ def readfile():
 
 
 def updatefile():
-    pass
+    name = input("Enter the name of the file: ")
+    path = Path(name)
+    if path.exists():
+        print("Operations")
+        print("1. Rename file")
+        print("1. Apprend file")
+        print("1. Overwrite file")
+
+        choice = int(input("Enter your choice: "))
+
+        if choice == 1:
+            newname = ("Enter new name")
+            newpath = Path(newname)
+            if not newpath.exists():
+                path.rename(newpath)
+                print("Renamed successfully")
+            else:
+                print("file name already exists")
+        elif choice == 2:
+            readfile()
+        elif choice == 3:
+            updatefile()
+
+
 
 def deletefile():
     pass
