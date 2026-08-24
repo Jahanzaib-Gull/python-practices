@@ -18,7 +18,19 @@ def createfile():
         print(f"an error occured as {err}")
 
 def readfile():
-    pass
+    try:
+        name = input("Enter the name of the file: ")
+        path = Path(name)
+        if path.exists():
+            with open(path,"r") as f:
+                content = f.read
+                print(f"Your file content is \n {content}")
+        else:
+            print("file doses not exist")
+    except Exception as err:
+        print(f"an error occured as {err}")
+
+
 
 def updatefile():
     pass
