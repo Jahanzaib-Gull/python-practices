@@ -33,28 +33,37 @@ def readfile():
 
 
 def updatefile():
-    name = input("Enter the name of the file: ")
-    path = Path(name)
-    if path.exists():
-        print("Operations")
-        print("1. Rename file")
-        print("1. Apprend file")
-        print("1. Overwrite file")
+    try:
+        name = input("Enter the name of the file: ")
+        path = Path(name)
+        if path.exists():
+            print("Operations")
+            print("1. Rename file")
+            print("1. Apprend file")
+            print("1. Overwrite file")
 
-        choice = int(input("Enter your choice: "))
+            choice = int(input("Enter your choice: "))
 
-        if choice == 1:
-            newname = ("Enter new name")
-            newpath = Path(newname)
-            if not newpath.exists():
-                path.rename(newpath)
-                print("Renamed successfully")
-            else:
-                print("file name already exists")
-        elif choice == 2:
-            readfile()
-        elif choice == 3:
-            updatefile()
+            if choice == 1:
+                newname = ("Enter new name")
+                newpath = Path(newname)
+                if not newpath.exists():
+                    path.rename(newpath)
+                    print("Renamed successfully")
+                else:
+                    print("file name already exists")
+            elif choice == 2:
+                with open(path,"a") as f:
+                    data = input("What yo u want to append :-")
+                    f.write(" "+data)
+                print("successfully appended")
+            elif choice == 3:
+                with open(path,"w") as f:
+                    data = input("What yo u want to overwrite :-")
+                    f.write(data)
+                print("successfully overwrite")
+    except Exception as err:
+        print(f"an error occured as {err}")
 
 
 
