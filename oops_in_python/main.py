@@ -71,3 +71,25 @@
 
 
 # print(reebok.material)
+
+
+class Animal:
+    a = 12  #class attribute
+
+    def __init__(self, name):
+        self.name = name #instance attribute
+
+    def hello(self): #instance method
+        print(f"How are you my name is {self.name}")
+
+    @classmethod
+    def details(cls):
+        print(f"How are you my name is {self.name}")
+
+obj = Animal("lion")
+
+obj.name = "elephant"
+
+obj.hello()
+
+obj.details()
