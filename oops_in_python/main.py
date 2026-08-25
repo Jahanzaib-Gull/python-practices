@@ -33,12 +33,12 @@
 class bags:
     name = "baggify"
 
-    def details():
+    def details(self):
         print("Hello this is a bag company")
 
 reebok = bags()
 campus = bags()
-
+            
 print(bags.name)
 print(reebok.name)
 
@@ -54,3 +54,5 @@ print(reebok.name)
 #     ~~~~~~~~~~~~~~^^
 # TypeError: bags.details() takes 0 positional arguments but 1 was given
 # PS E:\Python\python-practices> (Set-E
+
+reebok.details()
