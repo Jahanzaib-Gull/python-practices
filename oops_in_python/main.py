@@ -73,23 +73,28 @@
 # print(reebok.material)
 
 
-class Animal:
-    a = 12  #class attribute
+# class Animal:
+#     a = 12  #class attribute
 
-    def __init__(self, name):
-        self.name = name #instance attribute
+#     def __init__(self, name):
+#         self.name = name #instance attribute
 
-    def hello(self): #instance method
-        print(f"How are you my name is {self.name}")
+#     def hello(self): #instance method this will object
+#         print(f"How are you my name is {self.name}")
 
-    @classmethod
-    def details(cls):
-        print(f"How are you my name is {self.name}")
+#     @classmethod # class method  this will class 
+#     def details(cls):
+#         print(f"How are you my name is {cls.a}")
 
-obj = Animal("lion")
+#     @staticmethod #this is static method it will not target any location
+#     def speak():
+#         print("i am a static method")
 
-obj.name = "elephant"
 
-obj.hello()
+# obj = Animal("lion")
 
-obj.details()
+# obj.name = "elephant"
+
+# obj.hello()
+
+# obj.details()
