@@ -30,29 +30,40 @@
 
 #objects
 
-class bags:
-    name = "baggify"
+# class bags:
+#     name = "baggify"
 
-    def details(self):
-        print("Hello this is a bag company")
+#     def details(self):
+#         print("Hello this is a bag company")
 
-reebok = bags()
-campus = bags()
+# reebok = bags()
+# campus = bags()
             
-print(bags.name)
-print(reebok.name)
+# print(bags.name)
+# print(reebok.name)
 
+
+# # reebok.details()
+
+# # PS E:\Python\python-practices> python -u "e:\Python\python-practices\oops_in_python\main.py"
+# # baggify
+# # baggify
+# # Traceback (most recent call last):
+# #   File "e:\Python\python-practices\oops_in_python\main.py", line 46, in <module>
+# #     reebok.details()
+# #     ~~~~~~~~~~~~~~^^
+# # TypeError: bags.details() takes 0 positional arguments but 1 was given
+# # PS E:\Python\python-practices> (Set-E
 
 # reebok.details()
 
-# PS E:\Python\python-practices> python -u "e:\Python\python-practices\oops_in_python\main.py"
-# baggify
-# baggify
-# Traceback (most recent call last):
-#   File "e:\Python\python-practices\oops_in_python\main.py", line 46, in <module>
-#     reebok.details()
-#     ~~~~~~~~~~~~~~^^
-# TypeError: bags.details() takes 0 positional arguments but 1 was given
-# PS E:\Python\python-practices> (Set-E
 
-reebok.details()
+
+class Bags:
+    def __init__(self, material, zips, pockets):
+        self.material = material
+        self.zips = zips
+        self.pockets = pockets 
+
+reebok = Bags("leather",3,2)
+campus = Bags("polyster", 2,4)
