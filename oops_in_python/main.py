@@ -59,11 +59,15 @@
 
 
 
-class Bags:
-    def __init__(self, material, zips, pockets):
-        self.material = material
-        self.zips = zips
-        self.pockets = pockets 
+# class Bags:
 
-reebok = Bags("leather",3,2)
-campus = Bags("polyster", 2,4)
+#     def __init__(self, material, zips, pockets):
+#         self.material = material
+#         self.zips = zips
+#         self.pockets = pockets 
+
+# reebok = Bags("leather",3,2)
+# campus = Bags("polyster", 2,4)
+
+
+# print(reebok.material)
