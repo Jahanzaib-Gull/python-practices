@@ -41,3 +41,16 @@ campus = bags()
 
 print(bags.name)
 print(reebok.name)
+
+
+# reebok.details()
+
+# PS E:\Python\python-practices> python -u "e:\Python\python-practices\oops_in_python\main.py"
+# baggify
+# baggify
+# Traceback (most recent call last):
+#   File "e:\Python\python-practices\oops_in_python\main.py", line 46, in <module>
+#     reebok.details()
+#     ~~~~~~~~~~~~~~^^
+# TypeError: bags.details() takes 0 positional arguments but 1 was given
+# PS E:\Python\python-practices> (Set-E
