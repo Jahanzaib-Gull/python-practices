@@ -98,3 +98,8 @@
 # obj.hello()
 
 # obj.details()
+
+
+
+# Inheritance 
+
