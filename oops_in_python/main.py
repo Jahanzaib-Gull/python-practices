@@ -340,20 +340,21 @@
 
 
 
-class numbers:
-    def __init__(self,num):
-        self.num = num
+# class numbers:
+#     def __init__(self,num):
+#         self.num = num
 
-    def __add__(self, other):
-        return self.num + other.num
+#     def __add__(self, other):
+#         return self.num + other.num
 
-    def __eq__(self, value):
-        return self.num == value.num
+#     def __eq__(self, value):
+#         return self.num == value.num
 
-n1 = numbers(21)
-n2 = numbers(11)
+# n1 = numbers(21)
+# n2 = numbers(11)
 
-print(n1+n2)    
+# print(n1+n2)    
 
 
-print(n1 == n2)
+# print(n1 == n2)
+
