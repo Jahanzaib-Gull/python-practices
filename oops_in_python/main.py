@@ -160,22 +160,32 @@
 
 
 #multiple inheritence
-class Animal:
-    def __init__(self,name):
-        self.name = name
+# class Animal:
+#     def __init__(self,name):
+#         self.name = name
 
 
-class Humans:
-    def __init__(self,id):
-        self.id = id
+# class Humans:
+#     def __init__(self,id):
+#         self.id = id
 
 
-class Robots(Humans,Animal):
-    def __init__(self, id,name):
-        Humans.__init__(id)
-        Animal.__init__(name)
+# class Robots(Humans,Animal):
+#     def __init__(self, id,name):
+#         Humans.__init__(id)
+#         Animal.__init__(name)
 
-robo = Robots(12,"zebo")
+# robo = Robots(12,"zebo")
 
 
-    
+
+
+# polymorphism (many forms but same name)
+
+# def hello():
+#     print("hello")
+
+# def hello():
+#     print("Hi")
+
+
