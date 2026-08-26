@@ -242,3 +242,27 @@
 #         print(f"how are you")
 #     def speak(self,a,b):
 #         print("hello")
+
+
+#Encapsulation
+
+# not protected
+class Animal:
+    a=12 #public class attribute
+
+print(Animal.a)
+
+
+
+class Factory:
+    name = "BMW" #public class attribute
+    def __init__(self,type,tyre,color):
+        self.color = color #public instance attribute
+        self.tyre =tyre
+        self.type = type
+
+
+car1 = Factory("sedan","MRF","black")
+
+car1.name = "Audi"
+
