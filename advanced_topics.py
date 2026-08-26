@@ -44,10 +44,25 @@
 
 
 
+# def extra_greeting(func):
+#     def wrapper(a,b,c):
+#         print("hello from zaib")
+#         func(a,b,c)
+#         print("thank you visit again")
+#     return wrapper 
+
+
+# @extra_greeting
+# def addition(a,b,c):
+#     print(a+b+c)
+
+# addition(1,2,3)
+
+
 def extra_greeting(func):
-    def wrapper(a,b,c):
+    def wrapper(*args,**kwargs):
         print("hello from zaib")
-        func(a,b,c)
+        func(*args,**kwargs)
         print("thank you visit again")
     return wrapper 
 
