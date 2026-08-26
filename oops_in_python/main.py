@@ -104,22 +104,45 @@
 # Inheritance 
 
 
-class Animal: #parent 
-    a = 12
-    def __init__(self, name):
-        self.name = name
+# class Animal: #parent 
+#     a = 12
+#     def __init__(self, name):
+#         self.name = name
+
+#     def details(self):
+#         print(f"hello {self.name}")
+
+# class Humans(Animal): #child
+#     pass
+
+# obj = Animal("lion")
+
+# obj2 = Humans("Bilal")
+
+# obj2.details()
+# print(obj2.a)
+
+# #child object has power to access attributes and methods of parent
+
+
+class BagFactory:
+    def __init__(self,material,zips,pockets):
+        self.material = material
+        self.zips = zips
+        self.pockets = pockets
 
     def details(self):
-        print(f"hello {self.name}")
+        print("Your bag details are :")
+        print(self.material)
+        print(self.zips)
+        print(self.pockets)
 
-class Humans(Animal): #child
-    pass
 
-obj = Animal("lion")
+class Reebok(BagFactory):
+    def __init__(self, material, zips, pockets):
+        super().__init__(material, zips, pockets)
 
-obj2 = Humans("Bilal")
 
-obj2.details()
-print(obj2.a)
+bag1 = BagFactory("leather",3,4)
 
-#child object has power to access attributes and methods of parent
+bag2 = Reebok("polyster",4,2)
