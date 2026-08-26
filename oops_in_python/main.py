@@ -289,3 +289,34 @@
 # obj = hello()
 
 # obj.info()
+
+
+
+
+
+
+#Abstraction
+
+from abc import ABC,abstractmethod
+
+class enforce(ABC):
+    @abstractmethod
+    def start():
+        pass
+
+class bike(enforce):
+    def start():
+        pass
+
+class car(enforce):
+    def start():
+        pass
+
+class truck(enforce):
+    def start():
+        pass
+
+
+obj1 = bike()
+obj2 = car()
+obj3 = truck()
