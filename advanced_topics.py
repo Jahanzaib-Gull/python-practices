@@ -59,16 +59,21 @@
 # addition(1,2,3)
 
 
-def extra_greeting(func):
-    def wrapper(*args,**kwargs):
-        print("hello from zaib")
-        func(*args,**kwargs)
-        print("thank you visit again")
-    return wrapper 
+# def extra_greeting(func):
+#     def wrapper(*args,**kwargs):
+#         print("hello from zaib")
+#         func(*args,**kwargs)
+#         print("thank you visit again")
+#     return wrapper 
 
 
-@extra_greeting
-def addition(a,b,c):
-    print(a+b+c)
+# @extra_greeting
+# def addition(a,b,c):
+#     print(a+b+c)
 
-addition(1,2,3)
+# addition(1,2,3)
+
+
+
+
+#Comprehensions — One-liners
