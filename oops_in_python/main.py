@@ -262,12 +262,15 @@ class Factory:
         self.__tyre =tyre
         self.type = type
 
-    def details(self):
+    def __details(self): #private method
         print(f"i am {self.name} and {self._age} old")
+
+    
 
 
 
 car1 = Factory("sedan","MRF","black")
 
-print(car1.__name)
+# print(car1.__name)# cannot acces outside 
+# car1.__details()
 
