@@ -266,11 +266,16 @@ class Factory:
         print(f"i am {self.name} and {self._age} old")
 
     
-
+class hello(Factory):
+    # print(Factory.__name)#also cannot access
+    pass
 
 
 car1 = Factory("sedan","MRF","black")
 
 # print(car1.__name)# cannot acces outside 
 # car1.__details()
+
+
+
 
