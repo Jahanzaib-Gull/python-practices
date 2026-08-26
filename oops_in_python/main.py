@@ -247,35 +247,45 @@
 #Encapsulation
 
 # not protected
-class Animal:
-    a=12 #public class attribute
+# class Animal:
+#     a=12 #public class attribute
 
-print(Animal.a)
+# print(Animal.a)
 
 
 
-class Factory:
-    __name = "BMW"  #private attribute
-    _old = 12 # python does not support protected modifier the underscore is only for other language developers 
-    def __init__(self,type,tyre,color):
-        self.color = color #public instance attribute
-        self.__tyre =tyre
-        self.type = type
+# class Factory:
+#     __name = "BMW"  #private attribute
+#     _old = 12 # python does not support protected modifier the underscore is only for other language developers 
+#     def __init__(self,type,tyre,color):
+#         self.color = color #public instance attribute
+#         self.__tyre =tyre
+#         self.type = type
 
-    def __details(self): #private method
-        print(f"i am {self.name} and {self._age} old")
+#     def __details(self): #private method
+#         print(f"i am {self.name} and {self._age} old")
 
     
-class hello(Factory):
-    # print(Factory.__name)#also cannot access
-    pass
+# class hello(Factory):
+#     # print(Factory.__name)#also cannot access
+#     pass
 
 
-car1 = Factory("sedan","MRF","black")
+# car1 = Factory("sedan","MRF","black")
 
-# print(car1.__name)# cannot acces outside 
-# car1.__details()
-
-
+# # print(car1.__name)# cannot acces outside 
+# # car1.__details()
 
 
+#how private can be accesssed
+# class hello:
+#     __a=12
+
+#     @classmethod
+#     def info(cls):
+#         print(cls.__a)
+
+
+# obj = hello()
+
+# obj.info()
