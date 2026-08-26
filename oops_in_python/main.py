@@ -189,3 +189,20 @@
 #     print("Hi")
 
 
+
+class Animal:
+    def speak(self):
+        print("Animals do not speak ")
+
+class humans:
+    def speak(self):
+        print("humans can speak")
+
+
+
+obj = Animal()
+obj2 = humans()
+
+
+obj.speak()
+obj2.speak()
