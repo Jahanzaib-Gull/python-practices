@@ -36,7 +36,24 @@
 # print(addition(3,3,3))
 
 
-def info(**kwargs):
-    return kwargs
+# def info(**kwargs):
+#     return kwargs
 
-print(info(name="zaib",age=21,profession = "AI engineer"))
+# print(info(name="zaib",age=21,profession = "AI engineer"))
+
+
+
+
+def extra_greeting(func):
+    def wrapper(a,b,c):
+        print("hello from zaib")
+        func(a,b,c)
+        print("thank you visit again")
+    return wrapper 
+
+
+@extra_greeting
+def addition(a,b,c):
+    print(a+b+c)
+
+addition(1,2,3)
