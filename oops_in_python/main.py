@@ -256,11 +256,14 @@ print(Animal.a)
 
 class Factory:
     name = "BMW" #public class attribute
+    _old = 12 # python does not support protected modifier 
     def __init__(self,type,tyre,color):
         self.color = color #public instance attribute
         self.tyre =tyre
         self.type = type
 
+    def details(self):
+        print(f"i am {self.name} and {self._age} old")
 
 car1 = Factory("sedan","MRF","black")
 
