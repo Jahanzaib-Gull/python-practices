@@ -210,26 +210,35 @@
 
 #method overriding(we need inheritance)
 
-class Animal():
-    b = 11
-    def __init__(self,name):
+# class Animal():
+#     b = 11
+#     def __init__(self,name):
 
-        self.name = name
+#         self.name = name
 
-    def details(self):
-        print(f"{self.name}")
-
-
-class Humans(Animal):
-    a = 12
-    def __init__(self, name):
-        super().__init__(name)
-
-    def details(self):
-        super().details()
-        print(f"my name is {self.name}")
+#     def details(self):
+#         print(f"{self.name}")
 
 
-obj = Humans("zaib")
+# class Humans(Animal):
+#     a = 12
+#     def __init__(self, name):
+#         super().__init__(name)
 
-obj.details()
+#     def details(self):
+#         super().details()
+#         print(f"my name is {self.name}")
+
+
+# obj = Humans("zaib")
+
+# obj.details()
+
+
+# # mehod overloading(do not exist in python)
+
+# class hello:
+#     def speak(self,a):
+#         print(f"how are you")
+#     def speak(self,a,b):
+#         print("hello")
