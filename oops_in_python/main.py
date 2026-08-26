@@ -324,4 +324,16 @@
 
 
 
-#Dunder methods (starts and end with __)
+#Dunder methods (starts and end with __  they automatically performed when things connected to them triggers)
+
+
+class Animal:
+    def __init__(self,name):
+        self.name = name
+
+    def __str__(self):
+        return f"my name is {self.name}"
+
+obj = Animal("lion")
+
+print(obj)
