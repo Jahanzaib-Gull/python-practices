@@ -125,38 +125,57 @@
 # #child object has power to access attributes and methods of parent
 
 
-class BagFactory:
-    def __init__(self,material,zips,pockets):
-        self.material = material
-        self.zips = zips
-        self.pockets = pockets
+# class BagFactory:
+#     def __init__(self,material,zips,pockets):
+#         self.material = material
+#         self.zips = zips
+#         self.pockets = pockets
 
-    def details(self):
-        print("Your bag details are :")
-        print(self.material)
-        print(self.zips)
-        print(self.pockets)
-
-
-class Reebok(BagFactory):
-    def __init__(self, material, zips, pockets,color):
-        super().__init__(material, zips, pockets)
-        self.color=color
-
-    def details(self):
-        print(self.color)
-        return super().details()
-
-#multi level inheritence
-class Campus(Reebok):
-    def __init__(self, material, zips, pockets, color,size):
-        super().__init__(material, zips, pockets, color)
-        self.size = size
+#     def details(self):
+#         print("Your bag details are :")
+#         print(self.material)
+#         print(self.zips)
+#         print(self.pockets)
 
 
+# class Reebok(BagFactory):
+#     def __init__(self, material, zips, pockets,color):
+#         super().__init__(material, zips, pockets)
+#         self.color=color
+
+#     def details(self):
+#         print(self.color)
+#         return super().details()
+
+# #multi level inheritence
+# class Campus(Reebok):
+#     def __init__(self, material, zips, pockets, color,size):
+#         super().__init__(material, zips, pockets, color)
+#         self.size = size
 
 
+# bag1 = BagFactory("leather",3,4)
 
-bag1 = BagFactory("leather",3,4)
+# bag2 = Reebok("polyster",4,2,"black")
 
-bag2 = Reebok("polyster",4,2,"black")
+
+#multiple inheritence
+class Animal:
+    def __init__(self,name):
+        self.name = name
+
+
+class Humans:
+    def __init__(self,id):
+        self.id = id
+
+
+class Robots(Humans,Animal):
+    def __init__(self, id,name):
+        Humans.__init__(id)
+        Animal.__init__(name)
+
+robo = Robots(12,"zebo")
+
+
+    
