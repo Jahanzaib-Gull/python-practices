@@ -147,6 +147,16 @@ class Reebok(BagFactory):
         print(self.color)
         return super().details()
 
+#multi level inheritence
+class Campus(Reebok):
+    def __init__(self, material, zips, pockets, color,size):
+        super().__init__(material, zips, pockets, color)
+        self.size = size
+
+
+
+
+
 bag1 = BagFactory("leather",3,4)
 
 bag2 = Reebok("polyster",4,2,"black")
