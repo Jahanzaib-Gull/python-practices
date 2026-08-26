@@ -139,10 +139,14 @@ class BagFactory:
 
 
 class Reebok(BagFactory):
-    def __init__(self, material, zips, pockets):
+    def __init__(self, material, zips, pockets,color):
         super().__init__(material, zips, pockets)
+        self.color=color
 
+    def details(self):
+        print(self.color)
+        return super().details()
 
 bag1 = BagFactory("leather",3,4)
 
-bag2 = Reebok("polyster",4,2)
+bag2 = Reebok("polyster",4,2,"black")
