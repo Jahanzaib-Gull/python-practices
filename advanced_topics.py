@@ -34,3 +34,9 @@
 #     return s
 
 # print(addition(3,3,3))
+
+
+def info(**kwargs):
+    return kwargs
+
+print(info(name="zaib",age=21,profession = "AI engineer"))
