@@ -358,3 +358,15 @@
 
 # print(n1 == n2)
 
+
+
+
+# a=12
+# b=11
+
+# print(a+b)
+# print(type(a))
+
+# print(dir(int))
+
+# v=[12,45,55] end of oops
