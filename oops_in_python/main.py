@@ -105,6 +105,7 @@
 
 
 class Animal: #parent 
+    a = 12
     def __init__(self, name):
         self.name = name
 
@@ -119,3 +120,6 @@ obj = Animal("lion")
 obj2 = Humans("Bilal")
 
 obj2.details()
+print(obj2.a)
+
+#child object has power to access attributes and methods of parent
