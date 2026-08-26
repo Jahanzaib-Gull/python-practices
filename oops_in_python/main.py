@@ -108,9 +108,14 @@ class Animal: #parent
     def __init__(self, name):
         self.name = name
 
+    def details(self):
+        print(f"hello {self.name}")
+
 class Humans(Animal): #child
     pass
 
 obj = Animal("lion")
 
 obj2 = Humans("Bilal")
+
+obj2.details()
