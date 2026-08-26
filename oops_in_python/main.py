@@ -190,19 +190,46 @@
 
 
 
-class Animal:
-    def speak(self):
-        print("Animals do not speak ")
+# class Animal:
+#     def speak(self):
+#         print("Animals do not speak ")
 
-class humans:
-    def speak(self):
-        print("humans can speak")
-
-
-
-obj = Animal()
-obj2 = humans()
+# class humans:
+#     def speak(self):
+#         print("humans can speak")
 
 
-obj.speak()
-obj2.speak()
+
+# obj = Animal()
+# obj2 = humans()
+
+
+# obj.speak()
+# obj2.speak()
+
+
+#method overriding(we need inheritance)
+
+class Animal():
+    b = 11
+    def __init__(self,name):
+
+        self.name = name
+
+    def details(self):
+        print(f"{self.name}")
+
+
+class Humans(Animal):
+    a = 12
+    def __init__(self, name):
+        super().__init__(name)
+
+    def details(self):
+        super().details()
+        print(f"my name is {self.name}")
+
+
+obj = Humans("zaib")
+
+obj.details()
