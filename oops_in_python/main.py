@@ -327,13 +327,27 @@
 #Dunder methods (starts and end with __  they automatically performed when things connected to them triggers)
 
 
-class Animal:
-    def __init__(self,name):
-        self.name = name
+# class Animal:
+#     def __init__(self,name):
+#         self.name = name
 
-    def __str__(self):
-        return f"my name is {self.name}"
+#     def __str__(self):
+#         return f"my name is {self.name}"
 
-obj = Animal("lion")
+# obj = Animal("lion")
 
-print(obj)
+# print(obj) there are many dunder methods
+
+
+
+class numbers:
+    def __init__(self,num):
+        self.num = num
+
+    def __add__(self, other):
+        return self.num + other.num
+
+n1 = numbers(21)
+n2 = numbers(11)
+
+print(n1+n2)
