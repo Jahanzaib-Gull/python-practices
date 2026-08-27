@@ -152,3 +152,11 @@
 # names  = ["A", "B", "C"]
 # scores = [90, 85, 78]
 # pairs  = list(zip(names, scores))
+
+
+
+# a=["zaib","haris","ali","bilal"]
+
+# len_of_a = list(map(len,a))
+
+# print(len_of_a)
