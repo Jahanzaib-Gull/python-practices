@@ -118,6 +118,18 @@
 # check(12)
 
 
-check = lambda x: print("even") if x%2==0 else print("odd")
+# check = lambda x: print("even") if x%2==0 else print("odd")
 
-check(12)
+# check(12)
+
+
+# def addition(a,b):
+#     print(a+b)
+
+# addition(10,20)
+
+
+
+addition = lambda a,b : a+b
+
+print(addition(10,20))
