@@ -93,3 +93,14 @@
 # #         b.append(i)
 
 # print(b)
+
+
+# # List comprehension
+# squares = [x**2 for x in range(5)]         # [0,1,4,9,16]
+# evens   = [x for x in range(10) if x%2==0]  # [0,2,4,6,8]
+
+# # Dict comprehension
+# squared = {x: x**2 for x in range(5)}   # {0:0,1:1,2:4...}
+
+# # Set comprehension
+# unique = {x%3 for x in range(10)}  
