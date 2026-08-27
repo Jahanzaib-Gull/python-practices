@@ -160,3 +160,13 @@
 # len_of_a = list(map(len,a))
 
 # print(len_of_a)
+
+
+
+# cel = [0,20,30,35]
+
+
+
+# farenheights = list(map(lambda x: (x*(9/5)+35),cel))
+
+# print(farenheights)
