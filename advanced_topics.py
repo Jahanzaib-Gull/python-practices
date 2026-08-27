@@ -130,6 +130,25 @@
 
 
 
-addition = lambda a,b : a+b
+# addition = lambda a,b : a+b
 
-print(addition(10,20))
+# print(addition(10,20))
+
+
+
+
+
+#map(), filter(), zip()
+
+# nums = [1, 2, 3, 4, 5]
+
+# # map — transform every item
+# doubled = list(map(lambda x: x*2, nums))  # [2,4,6,8,10]
+
+# # filter — keep items that pass the test
+# evens = list(filter(lambda x: x%2==0, nums)) # [2,4]
+
+# # zip — combine two lists into pairs
+# names  = ["A", "B", "C"]
+# scores = [90, 85, 78]
+# pairs  = list(zip(names, scores))
