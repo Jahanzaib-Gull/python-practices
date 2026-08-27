@@ -77,3 +77,6 @@
 
 
 #Comprehensions — One-liners
+a=1111111111
+
+print("even" ) if a %2 ==0 else print("odd") #ternary operation
