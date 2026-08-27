@@ -104,3 +104,20 @@
 
 # # Set comprehension
 # unique = {x%3 for x in range(10)}  
+
+
+
+#lambda function
+
+# def check(a):
+#     if a %2==0:
+#         print("even")
+#     else:
+#         print("odd")
+
+# check(12)
+
+
+check = lambda x: print("even") if x%2==0 else print("odd")
+
+check(12)
