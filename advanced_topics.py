@@ -25,7 +25,7 @@ greetings()
 
 
 
- *args and **kwargs
+#  *args and **kwargs
 
 def addition(*args):
     s=0
